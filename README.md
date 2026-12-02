@@ -32,7 +32,7 @@ mid-execution, etc.
 Just clone the repository, `cd` into the Smalltalk-dialect-specific
 image directory of your choice
 (Pharo or 
-[Smalltalk/X jv-branch](https://swing.fit.cvut.cz/projects/stx-jv)
+[Smalltalk/X jv-branch](https://jan.vrany.io/stx)
 ), type `make` to download the base Smalltalk and build the image,
 and then `make run` to run the dev environment:
 
