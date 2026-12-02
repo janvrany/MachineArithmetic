@@ -25,9 +25,6 @@ environment: proofs can be
 [hot-code-replaced](https://wiki.eclipse.org/FAQ_What_is_hot_code_replace%3F)
 mid-execution, etc.
 
-XXXXX we describe in our papers
-[Towards a Dynabook for verified VM construction](https://doi.org/10.1016/j.cola.2024.101275)
-and [Live Proof-by-Induction](https://openreview.net/pdf?id=AaMvINlc7d).
 
 
 ## How to load
@@ -118,3 +115,19 @@ See [README_Z3_bindings.md](README_Z3_bindings.md)
 
 
 [1]: https://swing.fit.cvut.cz/projects/stx-jv
+
+
+## Further Reading
+
+ * Boris Shingarov and Jan Vraný: Towards a Dynabook for verified VM construction
+   https://doi.org/10.1016/j.cola.2024.101275
+
+ * Boris Shingarov and Jan Vraný: Debugging a Smalltalk VM assisted by large automated reasoning
+   https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.Programming.2025.4
+
+ * Jan Vraný and Boris Shingarov: Tinyrossa: A Compiler Framework for Vertical, Verified Construction of Smalltalk VMs
+   https://dl.acm.org/doi/10.1145/3660829.3660838
+
+ * Boris Shingarov: Live Proof-by-Induction
+   https://openreview.net/pdf?id=AaMvINlc7d
+
