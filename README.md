@@ -17,12 +17,12 @@ hierarchies on the fly](https://drops.dagstuhl.de/entities/document/10.4230/OASI
 
 This repo contains the core prover.
 The underlying algorithms are essentially similar to those in
-[LiquidHaskell](https://lh),
+[LiquidHaskell](https://github.com/ucsd-progsys/liquidhaskell),
 _mutatis mutandis_ for the dynamic nature of Smalltalk
 and for our overarching goal of extreme debuggability of a Dynabook-like
 environment: proofs can be
-[GT]()-inspected and
-[hot-code-replaced](https://)
+[GT](https://gtoolkit.com)-inspected and
+[hot-code-replaced](https://wiki.eclipse.org/FAQ_What_is_hot_code_replace%3F)
 mid-execution, etc.
 
 XXXXX we describe in our papers
